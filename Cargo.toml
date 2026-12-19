@@ -1,0 +1,19 @@
+[package]
+name = "autodnd"
+version = "0.2.1"
+edition = "2024"
+description = "PipeWire watcher that runs commands on audio/video capture transitions"
+license = "Apache-2.0"
+repository = "https://github.com/savchenko/autodnd"
+readme = "README.md"
+
+[dependencies]
+libc = "0.2"
+serde = "1"
+serde_json = "1"
+signal-hook = "0.4"
+
+[profile.release]
+opt-level = 3
+strip = true
+lto = true
