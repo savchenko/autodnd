@@ -30,4 +30,4 @@ autodnd --on 'makoctl mode -a quiet' --off 'makoctl mode -r quiet'
 
 ## License
 
-Licensed under the [Apache License, Version 2.0](LICENSE).
+[BSD Zero Clause License (0BSD)](LICENSE).
